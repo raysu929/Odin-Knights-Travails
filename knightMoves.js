@@ -15,6 +15,9 @@ function knightMoves(start, end){
         path.forEach(step => console.log(step));
         return path;
       }
-
+  for (let [dx, dy] of moves) {
+    const nx = x + dx;
+    const ny = y + dy;
+  }
   }
 } 
