@@ -18,6 +18,9 @@ function knightMoves(start, end){
   for (let [dx, dy] of moves) {
     const nx = x + dx;
     const ny = y + dy;
+    if (nx >= 0 && nx < 8 && ny >= 0 && ny < 8) {
+    }
   }
+  
   }
 } 
