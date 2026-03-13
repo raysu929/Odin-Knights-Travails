@@ -19,6 +19,12 @@ function knightMoves(start, end){
     const nx = x + dx;
     const ny = y + dy;
     if (nx >= 0 && nx < 8 && ny >= 0 && ny < 8) {
+      const key = `${nx},${ny}`;
+
+      if (!visited.has(key)){
+        visited.add(key);
+        queue.push([...path,[nx,ny]]);
+      }
     }
   }
   
