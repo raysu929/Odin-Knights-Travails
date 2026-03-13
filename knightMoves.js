@@ -10,5 +10,11 @@ function knightMoves(start, end){
   while(queue.length > 0){
     const path = queue.shift();
     const [x,y] = path[path.length - 1];
+      if (x === end[0] && y === end[1]){
+        console.log(`You made it in ${path.length-1} moves.`);
+        path.forEach(step => console.log(step));
+        return path;
+      }
+
   }
 } 
