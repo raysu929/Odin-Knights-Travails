@@ -6,6 +6,8 @@ const moves = [
 function knightMoves(start, end){
   const queue = [[start]];
   const visited = new Set();
+  visited.add(start.toString());
+
 
   while(queue.length > 0){
     const path = queue.shift();
